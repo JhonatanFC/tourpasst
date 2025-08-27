@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema normal -->
+    <style name="Theme.Mapa" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Tema del Splash -->
+    <style name="Theme.Mapa.Splash" parent="Theme.SplashScreen">
+        <!-- Fondo del splash -->
+        <item name="windowSplashScreenBackground">#0A0A0A</item>
+
+        <!-- Duración mínima visible -->
+        <item name="windowSplashScreenAnimationDuration">500</item>
+
+        <!-- Tema que se aplica al salir del splash -->
+        <item name="postSplashScreenTheme">@style/Theme.Mapa</item>
+    </style>
+
+</resources>

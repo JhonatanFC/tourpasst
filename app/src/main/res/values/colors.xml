@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bnw_white">#FFFFFFFF</color>
+    <color name="bnw_black">#FF000000</color>
+    <color name="bnw_text_primary">#DD000000</color>
+    <color name="bnw_text_secondary">#99000000</color>
+    <color name="bnw_border">#14000000</color> <!-- negro 8% -->
+    <color name="bnw_button_bg">#FF111111</color>
+    <color name="bnw_button_text">#FFFFFFFF</color>
+    <color name="ic_entrada_bg">#0A0A0A</color>
+</resources>

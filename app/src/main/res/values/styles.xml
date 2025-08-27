@@ -1,0 +1,28 @@
+<!-- res/values/styles.xml -->
+<resources>
+
+    <!-- Overlay base blanco/negro para controles -->
+    <style name="ThemeOverlay.BnW" parent="ThemeOverlay.Material3.Light">
+        <!-- Evita usar 'colorBackground' (no existe); usa los de Material3/Android -->
+        <item name="android:colorBackground">@android:color/white</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@android:color/black</item>
+        <item name="colorPrimary">@android:color/black</item>
+        <item name="colorPrimaryContainer">@android:color/black</item>
+        <item name="colorOutline">@android:color/darker_gray</item>
+    </style>
+
+    <!-- Overlay específico para la SearchView -->
+    <style name="ThemeOverlay.BnW.Search" parent="ThemeOverlay.BnW">
+        <!-- Tintes de iconos del SearchView -->
+        <item name="colorControlNormal">@android:color/black</item>
+        <item name="colorControlActivated">@android:color/black</item>
+
+        <!-- Texto del cuadro de búsqueda -->
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textColorHint">#808080</item>
+    </style>
+
+    <!-- Overlay para el Spinner (si lo usas con android:theme) -->
+    <style name="ThemeOverlay.BnW.Spinner" parent="ThemeOverlay.BnW"/>
+</resources>

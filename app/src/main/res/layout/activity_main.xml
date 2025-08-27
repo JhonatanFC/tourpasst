@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"> <!-- MAPA a pantalla completa -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/map"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingClass" />
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/topButtonsCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="12dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="@color/bnw_border"
+        app:strokeWidth="1dp">
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/groupCategories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:measureWithLargestChild="true"
+            app:selectionRequired="false"
+            app:singleSelection="false">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSellado"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checkable="true"
+                android:text="Sellado"
+                android:gravity="center"
+                android:singleLine="false"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:minWidth="0dp"
+                android:minHeight="48dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                app:icon="@drawable/ic_pin_red"
+                app:iconGravity="textStart"
+                app:iconPadding="6dp"
+                app:iconSize="18dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApoyo"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checkable="true"
+                android:text="Apoyo"
+                android:gravity="center"
+                android:singleLine="false"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:minWidth="0dp"
+                android:minHeight="48dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                app:icon="@drawable/ic_pin_green"
+                app:iconGravity="textStart"
+                app:iconPadding="6dp"
+                app:iconSize="18dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTuristico"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checkable="true"
+                android:text="Turístico"
+                android:gravity="center"
+                android:singleLine="false"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:minWidth="0dp"
+                android:minHeight="48dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                app:icon="@drawable/ic_pin_blue"
+                app:iconGravity="textStart"
+                app:iconPadding="6dp"
+                app:iconSize="18dp" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/controlsCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="8dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topButtonsCard"
+        app:strokeColor="@color/bnw_border"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:id="@+id/controlsBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/bnw_white"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!--<androidx.appcompat.widget.SearchView
+                android:id="@+id/searchView"
+                android:layout_width="173dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_input_bnw"
+                android:iconifiedByDefault="false"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:queryHint="Buscar lugar..."
+                android:theme="@style/ThemeOverlay.BnW.Search" />-->
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/legendCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topButtonsCard"
+        app:strokeColor="@color/bnw_border"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@color/bnw_white"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <CheckBox
+                android:id="@+id/chkTourpass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/bnw_black"
+                android:drawableStart="@drawable/ic_pin_top20"
+                android:drawablePadding="8dp"
+                android:text="Tourpasst" />
+
+            <CheckBox
+                android:id="@+id/chkBuenos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_pin_top50"
+                android:drawablePadding="8dp"
+                android:text="Lugares Buenos (+130)" />
+
+            <CheckBox
+                android:id="@+id/chkExcelentes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_pin_top100"
+                android:drawablePadding="8dp"
+                android:text="Lugares Excelentes (+70)" />
+
+            <CheckBox
+                android:id="@+id/chkTop20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_pin_more"
+                android:drawablePadding="8dp"
+                android:text="TOP20 Lo Mejor de lo Mejor" />
+
+            <CheckBox
+                android:id="@+id/chkMasLocales"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_pin_more"
+                android:drawablePadding="8dp"
+                android:text="Mas Lugares Turísticos Locales" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView> <!-- Zona de botones abajo-izquierda (tu contenedor original) -->
+    <LinearLayout
+        android:id="@+id/bottomButtons"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,6 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_entrada_bg"/>
+    <foreground android:drawable="@drawable/ic_entrada_foreground"/>
+    <!-- opcional Android 13+: -->
+    <monochrome android:drawable="@drawable/ic_entrada_monochrome"/>
+</adaptive-icon>

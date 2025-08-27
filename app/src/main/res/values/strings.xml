@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Tourpasst</string>
+    <string name="label_username">Usuario o correo</string>
+    <string name="label_password">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="action_login">Iniciar sesión</string>
+    <string name="action_create_user">Crear usuario</string>
+    <string name="footer_tagline">Explora y descubre lugares increíbles</string>
+    <string name="error_required">Campo obligatorio</string>
+    <string name="error_invalid_credentials">Usuario o contraseña incorrectos</string>
+</resources>
